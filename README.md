@@ -9,6 +9,8 @@ Versión traducida (v1.0) en openMSX, con un Sony HB-F500 (MSX2 japonés).
 |---|
 | ![Pantalla de título](images/captura1.png) |
 | Pantalla de título|
+
+
 | | |
 |---|---|
 | <img src="images/captura2.png" alt="Inicio de juego" width="50%"> | <img src="images/captura3.png" alt="Saki, Yuko y Saya" width="50%"> |
