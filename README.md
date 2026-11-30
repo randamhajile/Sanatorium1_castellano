@@ -22,7 +22,7 @@ El juego correspondiente a la recopilación de la saga en formato DSK, exactamen
 | MD5 | `084ffa8287f1938f1930c9c6d89a61f8` |
 | SHA-1 | `50ac0cb74d8337ac8e801ad6bb296756870d7f62` |
 
-El parche es [`releases/SKD_Hyakki_ES_v1.0.ips`](releases/SOR1_ES_v1.0.ips), también disponible en la página de la release v1.0.
+El parche es [`releases/SoR1_ES_v1.0.ips`](releases/SOR1_ES_v1.0.ips), también disponible en la página de la release v1.0.
 
 
 ## Cómo aplicar el parche
