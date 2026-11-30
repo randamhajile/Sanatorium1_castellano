@@ -52,3 +52,9 @@ El resultado debe ser este:
 ## Pruebas
 
 - Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony HB-F500 con fmpac (emulador openMSX).
+
+## Créditos
+
+* **Juego original:** サナトリウム・オブ・ロマンス (The Sanatorium of Romance), Momonoki House, 1990.
+* **Traducción inicial e ingeniería inversa:** Claude.
+* **Traducción final, revisión y edición:** randamhajile.
