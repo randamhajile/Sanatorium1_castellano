@@ -1,5 +1,4 @@
-# Sanatorium of Romance 1 · Traducción al castellano
-## Qué se ha cambiado respecto al juego original
+# Qué se ha cambiado respecto al juego original
 
 Este documento resume, sin tecnicismos, qué se ha modificado en el disco original para que el juego se pueda jugar en castellano.
 
