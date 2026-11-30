@@ -22,8 +22,6 @@ Según las fuentes, el número 6 contiene dos programas principales: ***The Sana
 ## *The Sanatorium of Romance*
 Aventura de texto con imágenes y música, de temática romántica y adulta, que ocupa el primer disco del número 6 (el fichero `Peach Up 6 - Disk 1.dsk`, base de esta traducción). Una base de datos la clasifica como RPG, aunque en la práctica se juega como una novela visual lineal.
 
-El «©Momonoki House» que aparece en la pantalla del título es el sello de la empresa. Los créditos finales (dirección y guion, arte, fotografía, edición, música, coordinación y producción) se han traducido y romanizado en esta versión.
-
 ## Traducciones anteriores al castellano
 - Un parche en español de 1995, con una traducción a la que le faltaba mucho contenido respecto al texto original y tenía bastantes errores, y una revisión posterior en enero de 2021 (versión 2 del parche en febrero de 2021). Esa revisión incluía una fuente más legible en los menús y una traducción algo más fiel pero no del todo.
 - Esta traducción se ha hecho desde cero y se puede considerar la versión definitiva. A diferencia de las anteriores, se ha podido hacer una traducción fiel del original sin tener que acortar texto por falta de espacio e incluye los créditos finales traducidos. Aunque se parte del mismo juego, los textos, la fuente y las herramientas son distintos; consulta las notas técnicas para más detalles.
