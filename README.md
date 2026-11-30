@@ -13,7 +13,7 @@ Versión traducida (v1.0) en openMSX, con un Sony HB-F500 (MSX2 japonés).
 | | |
 |---|---|
 | ![Inicio de juego](images/captura2.png) | ![Saki, Yuko y Saya](images/captura3.png) |
-| Inicio de juego | Saki, Yuko y Saya |
+| Inicio de juego | Las protagonistas principales: Saki, Yuko y Saya |
 
 ## Qué necesitas
 
