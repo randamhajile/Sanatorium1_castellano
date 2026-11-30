@@ -1,7 +1,4 @@
 # Notas técnicas del parche de traducción al castellano
-
-Este documento resume, sin tecnicismos, qué se ha modificado en el disco original para que el juego se pueda jugar en castellano.
-
 ## 1. Los textos
 - Se han traducido todos los diálogos, narraciones y menús del japonés al castellano.
 - El texto traducido se ajusta solo a la pantalla: si una frase es demasiado larga, pasa a la línea siguiente sin cortar palabras.
