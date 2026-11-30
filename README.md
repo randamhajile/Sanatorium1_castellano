@@ -17,7 +17,7 @@ Versión traducida (v1.0) en openMSX, con un Sony HB-F500 (MSX2 japonés).
 
 ## Qué necesitas
 
-El juego correspondiente a la recopilación de la saga en formato DSK, exactamente este:
+El juego correspondiente en formato DSK, exactamente este:
 
 | | Valor |
 | --- | --- |
