@@ -4,3 +4,7 @@ El repositorio **no incluye el juego**: solo el parche IPS que convierte el jueg
 ## Capturas
 
 Versión traducida (v1.0) en openMSX, con un Sony HB-F500 (MSX2 japonés).
+| | 
+|---|
+| ![Pantalla de título](images/captura1.png) |
+| Pantalla de título|
