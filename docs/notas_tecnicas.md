@@ -1,4 +1,4 @@
-# Qué se ha cambiado respecto al juego original
+# Notas técnicas del parche de traducción al castellano
 
 Este documento resume, sin tecnicismos, qué se ha modificado en el disco original para que el juego se pueda jugar en castellano.
 
