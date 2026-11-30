@@ -9,6 +9,10 @@ Versión traducida (v1.0) en openMSX, con un Sony HB-F500 (MSX2 japonés).
 |---|
 | ![Pantalla de título](images/captura1.png) |
 | Pantalla de título|
+| | |
+|---|---|
+| ![Pantalla de título](capturas/captura_2.png) | ![Primera aparición de Hyakki](capturas/captura_4.png) |
+| Inicio de juego | Saki, Yuko y Saya |
 
 ## Qué necesitas
 
