@@ -10,7 +10,7 @@ Datos de las fichas de las bases de datos de MSX (ver fuentes):
 | Tipo | Revista en disco |
 | Desarrollo | Momonoki House |
 | Fecha | 1990 (septiembre de 1990 según una de las fuentes) |
-| Soporte | Disquete de 3,5" de doble densidad |
+| Soporte | 2 disquetes de 3,5" de doble densidad |
 | Requisitos | MSX2, 64 KB de RAM, 128 KB de VRAM |
 | Sonido | PSG y MSX-Music |
 | Control | Teclado y joystick, un jugador |
