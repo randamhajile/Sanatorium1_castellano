@@ -55,6 +55,6 @@ Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony H
 
 ## Créditos
 
-* **Juego original:** サナトリウム・オブ・ロマンス (The Sanatorium of Romance), Momonoki House, 1990.
+* **Juego original:** サナトリウム オブ ロマンス (The Sanatorium of Romance), Momonoki House, 1990.
 * **Traducción inicial e ingeniería inversa:** Claude.
 * **Traducción final, revisión y edición:** randamhajile.
