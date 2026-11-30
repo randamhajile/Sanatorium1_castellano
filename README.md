@@ -51,7 +51,7 @@ El resultado debe ser este:
 
 ## Pruebas
 
-- Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony HB-F500 con fmpac (emulador openMSX).
+Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony HB-F500 con fmpac (emulador openMSX).
 
 ## Créditos
 
