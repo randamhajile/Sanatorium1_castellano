@@ -32,6 +32,5 @@ El «©Momonoki House» que aparece en la pantalla del título es el sello de la
 - [Peach Up 6 (1990, MSX2, Momonoki House) – Generation MSX](https://www.generation-msx.nl/software/momonoki-house/peach-up-6/1477/)
 - [Peach Up #6 – MSX Games World](https://msxgamesworld.com/software.php?id=2433)
 - [The Sanatorium of Romance – MSX Games World](https://msxgamesworld.com/software.php?id=3669)
-- [Sanatorium Of Romance – Spanish translation revision – MSX Resource Center](https://www.msx.org/news/translations/en/sanatorium-of-romance-spanish-translation-revision)
 
 *Los datos proceden de bases de datos colaborativas y pueden contener errores; conviene contrastarlos antes de publicarlos como definitivos.*
