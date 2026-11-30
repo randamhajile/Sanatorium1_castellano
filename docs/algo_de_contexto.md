@@ -9,7 +9,7 @@ Datos de las fichas de las bases de datos de MSX (ver fuentes):
 | Título original | ピーチアップ６号 (*Peach Up 6*), también conocido como *Sports in the Autumn* (スポーツ・ザ・オータム) |
 | Desarrollo | Momonoki House |
 | Fecha | 1990 (septiembre de 1990 según una de las fuentes) |
-| Soporte | Disquete de 3,5" |
+| Soporte | Disquete de 3,5" de doble densidad |
 | Requisitos | MSX2, 64 KB de RAM, 128 KB de VRAM |
 | Sonido | PSG y MSX-Music |
 | Control | Teclado y joystick, un jugador |
