@@ -1,6 +1,7 @@
 # Introducción a la historia
 
-Es el año 1997. En una ciudad asolada por la lluvia ácida y un miasma que se arremolina, solo los jóvenes siguen rebosantes de energía, discutiendo y peleándose constantemente por las drogas. Un sanatorio —un lugar de refugio para chicos y chicas que ya no pueden soportar este entorno contaminado— sirve de escenario para esta historia.\
+Es el año 1997. En una ciudad asolada por la lluvia ácida y un miasma que se arremolina, solo los jóvenes siguen rebosantes de energía, discutiendo y peleándose constantemente por las drogas.\
+Un sanatorio —un lugar de refugio para chicos y chicas que ya no pueden soportar este entorno contaminado— sirve de escenario para esta historia.
 
 Shizuyo ha desaparecido.\
 Un objeto misterioso brilla en lo alto de una colina.\
