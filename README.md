@@ -64,5 +64,5 @@ Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony H
 * **Juego original:** サナトリウム オブ ロマンス (The Sanatorium of Romance), Momonoki House, 1990.
 * **Traducción inicial e ingeniería inversa:** Claude.
 * **Traducción final, revisión y edición:** randamhajile.
-* ****Imagen de carátula:** [MSX Peach Up 6 manual – Internet Archive](https://archive.org/details/msx-peach-up-6-manual/MSX%20Peach%20Up%206_manual/)
+* **Imagen de carátula:** [MSX Peach Up 6 manual – Internet Archive](https://archive.org/details/msx-peach-up-6-manual/MSX%20Peach%20Up%206_manual/)
 * **Licencia:** Este es un proyecto de traducción realizado por fans sin ánimo de lucro. No se distribuye ningún archivo original del juego; para aplicar el parche es necesario disponer de una copia legítima del mismo.
