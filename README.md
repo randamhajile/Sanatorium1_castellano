@@ -1,8 +1,8 @@
 # Parche de traducción al castellano de *The Sanatorium of Romance* (MSX2)
 
-> [!WARNING]
-> **Advertencia de contenido (+18 / NSFW)**
-> Este repositorio contiene los archivos de traducción para *The Sanatorium of Romance*, una obra original que incluye escenas gráficas de contenido sexual explícito. Al aplicar este parche, los textos traducidos reflejarán fielmente dicha temática adulta.
+> [!NOTE]
+>**Aviso de contenido**
+> Este repositorio contiene los archivos de traducción para *The Sanatorium of Romance*, una obra original que incluye escenas gráficas con contenido sexual. Al aplicar este parche, los textos traducidos reflejarán fielmente dicha temática adulta.
 
 Traducción no oficial y completa al castellano del juego *The Sanatorium of Romance* (Momonoki House, 1990) de MSX2, que salió en formato disquete de doble densidad (720 KB) como disco A del número 6 de la revista en disco *Peach Up*. Dicho juego es un *Adventure Game*, tal como se definía en la época, con escenas bastante subidas de tono, tal como era habitual en los juegos de esta revista. Este juego es muy sencillo de jugar, solo hay que ir dando a las opciones y avanzar en la historia. Está ambientado en un sanatorio para jóvenes con afectaciones de salud que les impiden respirar con normalidad el aire exterior. Pero cierta noche ocurre algo, y nuestras tres protagonistas tienen que tomar una decisión crucial si quieren saber qué le ha pasado a una compañera...
 
