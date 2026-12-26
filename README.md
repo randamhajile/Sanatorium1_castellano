@@ -1,4 +1,9 @@
-# *The Sanatorium of Romance* en castellano (MSX2)
+# Parche de traducción al castellano de *The Sanatorium of Romance* (MSX2)
+
+> [!WARNING]
+> **Advertencia de contenido (+18 / NSFW)**
+> Este repositorio contiene los archivos de traducción para *The Sanatorium of Romance*, una obra original que incluye escenas gráficas de contenido sexual explícito. Al aplicar este parche, los textos traducidos reflejarán fielmente dicha temática adulta.
+
 Traducción no oficial y completa al castellano del juego *The Sanatorium of Romance* (Momonoki House, 1990) de MSX2, que salió en formato disquete de doble densidad (720 KB) como disco A del número 6 de la revista en disco *Peach Up*. Dicho juego es un *Adventure Game*, tal como se definía en la época, con escenas bastante subidas de tono, tal como era habitual en los juegos de esta revista. Este juego es muy sencillo de jugar, solo hay que ir dando a las opciones y avanzar en la historia. Está ambientado en un sanatorio para jóvenes con afectaciones de salud que les impiden respirar con normalidad el aire exterior. Pero cierta noche ocurre algo, y nuestras tres protagonistas tienen que tomar una decisión crucial si quieren saber qué le ha pasado a una compañera...
 
 El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo.
@@ -66,3 +71,6 @@ Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony H
 * **Traducción final, revisión y edición:** randamhajile.
 * **Imagen de carátula:** [MSX Peach Up 6 manual – Internet Archive](https://archive.org/details/msx-peach-up-6-manual/MSX%20Peach%20Up%206_manual/)
 * **Licencia:** Este es un proyecto de traducción realizado por fans sin ánimo de lucro. No se distribuye ningún archivo original del juego; para aplicar el parche es necesario disponer de una copia legítima del mismo.
+> [!WARNING]
+> **Advertencia de contenido (+18 / NSFW)**
+> Este juego contiene escenas gráficas de violencia y contenido sexual explícito. No está recomendado para menores de edad ni para personas sensibles a este tipo de temáticas.
