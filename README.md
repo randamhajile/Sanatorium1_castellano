@@ -1,4 +1,4 @@
-# Parche de traducción al castellano de *The Sanatorium of Romance* (MSX2)
+# Traducción al castellano de *The Sanatorium of Romance* (MSX2)
 
 > [!NOTE]
 >**Aviso de contenido**
